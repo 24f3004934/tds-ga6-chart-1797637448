@@ -1,0 +1,9 @@
+import requests
+import json
+
+# Fetch chart data
+url = 'https://sanand0.github.io/tds-data/chart.json'
+res = requests.get(url)
+data = res.json()
+
+print(json.dumps(data))
